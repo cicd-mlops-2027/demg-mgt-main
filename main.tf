@@ -12,7 +12,7 @@ module "virtual_network" {
   version = "0.8.1"
 
   resource_group_name = local.resource_group_name
-  location = var.location
+  location            = var.location
   name                = local.resource_names.virtual_network_name
   subnets             = var.virtual_network_subnets
   address_space       = var.virtual_network_address_space
@@ -34,7 +34,7 @@ module "virtual_machine" {
   source_image_reference = {
     publisher = "Canonical"
     offer     = "0001-com-ubuntu-server-jammy"
-    sku       = "22_04-lts-gen2"
+    sku       = "24_04-lts-gen2"
     version   = "latest"
   }
 
